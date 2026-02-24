@@ -1,5 +1,5 @@
-Link:[Cafe_Harmony_Capstone_Project.xlsx](https://github.com/user-attachments/files/25525334/Cafe_Harmony_Capstone_Project.xlsx)
-            
+Link: [Capstone_Project January26.xlsx](https://github.com/user-attachments/files/25525534/Capstone_Project.January26.xlsx)
+
                                                                     Business Overview                                                        
 Café Harmony, a new and exciting virtual café chain! The café specializes in offering a variety of drinks, snacks, and light meals to customers. Over the past year, Café Harmony has seen impressive growth but now faces new challenges as the company is scaling to meet customer demand. The café has multiple locations across the city, each with its own performance metrics and unique customer preferences.
 
